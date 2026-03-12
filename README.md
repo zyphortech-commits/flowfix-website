@@ -1,36 +1,60 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# FlowFix Home Services
+
+Fast, Reliable Plumbing & Home Repairs — When You Need It Most.
+
+A production-ready website built for a local plumbing and home repair business serving the Mumbai/Thane region. Features a robust booking system, fully responsive UI, modern design, and highly optimized Local SEO configuration.
+
+## Tech Stack
+
+- **Framework**: Next.js 14 (App Router)
+- **Language**: TypeScript
+- **Styling**: TailwindCSS
+- **UI Components**: shadcn/ui
+- **Icons**: lucide-react
+- **Forms**: react-hook-form + Zod
 
 ## Getting Started
 
-First, run the development server:
+1. **Install Dependencies**
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+   ```bash
+   npm install
+   ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+2. **Run the Development Server**
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+   ```bash
+   npm run dev
+   ```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+   Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-## Learn More
+3. **Build for Production**
+   ```bash
+   npm run build
+   npm run start
+   ```
 
-To learn more about Next.js, take a look at the following resources:
+## Vercel Deployment Instructions
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+FlowFix is designed to be easily deployed to Vercel string out of the box with zero additional configuration needed.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+1. Push your code to a GitHub repository.
+2. Go to [Vercel](https://vercel.com/) and log in.
+3. Click "Add New..." -> "Project".
+4. Import your GitHub repository.
+5. Vercel will automatically detect that it is a Next.js project. You do not need to alter any Build or Output Settings.
+6. Under Environment Variables, add `NEXT_PUBLIC_APP_URL` matching your production naked domain (e.g., `https://flowfix.com`).
+7. Click **Deploy**.
 
-## Deploy on Vercel
+The build will complete in approximately 1-2 minutes, and your site will be live.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Features Included
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- ✅ Complete Mobile-First Responsive Design (Max width 1200px)
+- ✅ Floating sticky header with Click-to-Call
+- ✅ Advanced, accessible booking form with fast client-side validation
+- ✅ Backend `/api/book-service` handler ready out-of-the-box
+- ✅ Rich aesthetic tailored to "Trust & Urgency"
+- ✅ Dynamic programmatic SEO mapping (Sitemap & Robots.txt)
+- ✅ Included `application/ld+json` Schema components for LocalBusiness representation
